@@ -1,0 +1,26 @@
+{
+  "id": "./index.html",
+  "name": "JadwalKu",
+  "short_name": "JadwalKu",
+  "description": "Atur jadwal, tugas, keuangan, dan pengingat harian.",
+  "lang": "id",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#4F46E5",
+  "background_color": "#F6F5FC",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
